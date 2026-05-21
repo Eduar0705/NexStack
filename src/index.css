@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Paleta de marca NexStack (tomada del logo). Disponible como utilidades
+   Tailwind: bg-nexblue-700, text-nexteal-400, etc. */
+@theme {
+  --color-nexblue-50: #eef4ff;
+  --color-nexblue-400: #4d86f0;
+  --color-nexblue-500: #2563eb;
+  --color-nexblue-600: #1d56d6;
+  --color-nexblue-700: #1e40af;
+  --color-nexblue-900: #16276b;
+
+  --color-nexsky-400: #4eb3f0;
+  --color-nexsky-300: #7cc6f5;
+
+  --color-nexteal-400: #2dd4bf;
+  --color-nexteal-500: #14b8a6;
+
+  --color-nexgreen-400: #34d399;
+
+  --color-ink-900: #0f172a;
+  --color-ink-700: #334155;
+  --color-ink-500: #64748b;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); }
