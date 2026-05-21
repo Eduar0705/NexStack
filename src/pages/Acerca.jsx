@@ -1,4 +1,13 @@
+import useSEO from '../hooks/useSEO.js';
+
 export default function Acerca() {
+  useSEO({
+    title: 'Acerca de NexStack — Servidor de desarrollo local creado por Eduar Suarez',
+    description:
+      'Conoce NexStack, el gestor de servidores locales todo en uno (Apache, MySQL, PHP, Node.js, Python) creado por Eduar Suarez. Alternativa moderna a XAMPP y Laragon.',
+    path: '/acerca',
+  });
+
   return (
     <div className="mx-auto max-w-3xl px-4 py-16">
       <h1 className="text-4xl font-extrabold text-ink-900">Acerca de NexStack</h1>

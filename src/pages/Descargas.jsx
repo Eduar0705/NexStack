@@ -1,7 +1,7 @@
-// URL del instalador alojado en Google Drive. Se abre la página de Drive en
-// una pestaña nueva (lo más fiable para archivos grandes, que muestran aviso
-// de análisis antivirus en la descarga directa).
-const DOWNLOAD_URL = 'https://drive.google.com/file/d/1kLqx2dgWlf__hh5wFEt3FfTVQwOAuBqG/view?usp=sharing';
+import useSEO from '../hooks/useSEO.js';
+
+// URL del instalador (MediaFire). Se abre en una pestaña nueva.
+const DOWNLOAD_URL = 'https://www.mediafire.com/file/hzq55je5ofi26y0/NexStack-Setup-1.0.0.exe/file';
 const VERSION = '1.0.0';
 const TAMANO = '244 MB';
 
@@ -23,6 +23,13 @@ const requisitos = [
 ];
 
 export default function Descargas() {
+  useSEO({
+    title: 'Descargar NexStack gratis — Servidor local Apache, MySQL y PHP para Windows',
+    description:
+      'Descarga NexStack para Windows: un solo instalador con Apache, MySQL/MariaDB, PHP 8.5, phpMyAdmin, Composer, Node.js y Python. Gratis, sin configurar nada.',
+    path: '/descargas',
+  });
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-16">
       <header className="text-center">

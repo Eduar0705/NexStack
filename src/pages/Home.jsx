@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import useSEO from '../hooks/useSEO.js';
 
 const caracteristicas = [
   { titulo: 'Panel de control', desc: 'Inicia, detén y reinicia Apache y MySQL con un clic, con indicadores de estado y logs en tiempo real.' },
@@ -26,6 +27,13 @@ const pasos = [
 ];
 
 export default function Home() {
+  useSEO({
+    title: 'NexStack — Servidor de desarrollo local (Apache, MySQL, PHP) | Alternativa a XAMPP y Laragon',
+    description:
+      'NexStack: servidor de desarrollo local todo en uno para Windows. Apache, MySQL/MariaDB, PHP, phpMyAdmin, Node.js, Python y Composer en un solo instalador gratuito.',
+    path: '/',
+  });
+
   return (
     <>
       {/* Hero */}
